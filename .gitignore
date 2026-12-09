@@ -1,0 +1,20 @@
+# Rahasia
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Data besar / output
+*.csv
+*.parquet
+*.bak
+logs/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

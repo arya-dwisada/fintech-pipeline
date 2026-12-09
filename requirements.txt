@@ -1,0 +1,7 @@
+pandas
+sqlalchemy
+pyodbc
+faker
+numpy
+python-dotenv
+pytest
